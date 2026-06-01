@@ -1,317 +1,317 @@
 var imageListByGroup = [
   {
     "condition": "jp_jp",
-    "filepath": "jpdog_jpcountryside.jpg",
-    "focal": "jpdog",
-    "background": "jpcountryside",
-    "description": "田んぼ沿いの細い道に、赤いハーネスを付けた柴犬が立っています。右側には古い木造家屋が並び、奥には大きな木々と赤い鳥居が見えます。静かな日本の田舎の風景です。"
-  },
-  {
-    "condition": "jp_jp",
     "filepath": "jpdog_jpyard.jpg",
     "focal": "jpdog",
     "background": "jpyard",
-    "description": "日本の古い寺院の境内です。石畳の参道の上に、赤いハーネスを付けた柴犬が立っています。周囲には木造の建物、大きな木々、石灯籠や手水鉢があり、落ち着いた緑の多い雰囲気です。"
+    "description": "赤いハーネスをつけた薄茶色の柴犬が、静かな日本の寺院の中庭の石の通路に立っています。左側には、引き戸と反りのある屋根を備えた古い木造建物があります。背の高い木々、刈り込まれた低木、石灯籠、石の手水鉢が通路の周囲にあり、穏やかで木陰のある庭の雰囲気をつくっています。"
   },
   {
     "condition": "jp_jp",
-    "filepath": "jpwoman_jpcity.jpg",
-    "focal": "jpwoman",
-    "background": "jpcity",
-    "description": "夕暮れのような薄暗い石畳の路地。両側に木造の古い町家が並び、丸い提灯が温かく灯っています。右側に、白いTシャツと灰色のカーディガンを着た女性が立っています。奥には青い自動販売機が見えます。"
-  },
-  {
-    "condition": "jp_jp",
-    "filepath": "jpwoman_jpyard.jpg",
-    "focal": "jpwoman",
+    "filepath": "jpfountain_jpyard.jpg",
+    "focal": "jpfountain",
     "background": "jpyard",
-    "description": "木造の古い寺院の前庭で、女性が石畳の上に立っています。周囲には大きな木や緑の庭があり、落ち着いた和風の雰囲気です。"
+    "description": "静かな日本の寺院または神社の中庭です。左側には、引き戸、高くなった縁側、そして大きく傾斜した屋根を備えた古い木造建物があります。石の通路が、砂利と落ち葉に覆われた庭を通ってその建物へと続いています。右側には、背の高い木々と緑の草木の下に苔むした石灯籠が立っており、落ち着いた歴史ある庭の雰囲気を与えています。"
+  },
+  {
+    "condition": "jp_jp",
+    "filepath": "jpman_jpcountryside.jpg",
+    "focal": "jpman",
+    "background": "jpcountryside",
+    "description": "男性が、濃い色の瓦屋根を持つ伝統的な日本風の木造建物の間の狭い舗装された道に立っています。彼の後ろでは、その道が緑の野原を通って、背の高い常緑樹の前にある小さな赤い神社の鳥居へと続いています。昼間の屋外で、静かで田舎らしい風景です。"
   },
   {
     "condition": "jp_jp",
     "filepath": "jpman_jpyard.jpg",
     "focal": "jpman",
     "background": "jpyard",
-    "description": "緑の木々に囲まれた日本の古い木造寺院の前で、男性が石畳の参道脇に立っています。建物は大きな屋根と縁側があり、落ち着いた雰囲気です。"
+    "description": "男性が、静かな日本の寺院の庭の石の小道に立っています。彼の後ろには、引き戸と反りのある瓦屋根を備えた伝統的な木造建物があります。緑や黄色の葉をつけた木々が周囲を囲み、地面は砂利と落ち葉で覆われています。落ち着いた歴史ある雰囲気の風景です。"
   },
   {
-    "condition": "jp_nt",
-    "filepath": "jpwoman_ntapt.jpg",
+    "condition": "jp_jp",
+    "filepath": "jpwoman_jpcity.jpg",
     "focal": "jpwoman",
-    "background": "ntapt",
-    "description": "公園の広い芝生の上に、女性が一人立っています。ベージュのパーカー、濃いジーンズ、灰色の靴を身につけています。周囲には白い小さな花が咲き、後ろには大きな木々と集合住宅が並んでいます。空は曇っています。"
-  },
-  {
-    "condition": "jp_nt",
-    "filepath": "jpman_ntforest.jpg",
-    "focal": "jpman",
-    "background": "ntforest",
-    "description": "森の中の土の小道に、男性が正面を向いて立っています。周囲には背の高い木々が並び、地面には落ち葉や苔、枝が見えます。男性はグレーの上着、ベージュのシャツ、緑のズボン、黒い靴を着ています。全体的に静かな森林散策路の雰囲気です。"
-  },
-  {
-    "condition": "jp_nt",
-    "filepath": "jpwoman_ntforest.jpg",
-    "focal": "jpwoman",
-    "background": "ntforest",
-    "description": "森の中の土の遊歩道に、女性が一人立っています。周囲には背の高い木々が密集し、道は奥へまっすぐ続いています。女性は灰色のパーカー、緑のシャツ、黒いズボンを着て、落ち着いた表情でこちらを向いています。全体に静かな自然散策の雰囲気です。"
+    "background": "jpcity",
+    "description": "若い女性が、伝統的な木造建物が並ぶ狭い石畳の路地に立っています。おそらく日本です。右側には暖かな丸い提灯が灯り、木のすのこ状の壁にやわらかな光を投げかけています。彼女は灰色のカーディガン、白いシャツ、濃い色のパンツ、スニーカーを身につけて、カメラの方を向いています。静かな路地の突き当たりには、自動販売機が見えます。"
   },
   {
     "condition": "jp_nt",
     "filepath": "jpdog_ntpond.jpg",
     "focal": "jpdog",
     "background": "ntpond",
-    "description": "緑豊かな公園の湖畔で、赤いハーネスをつけた柴犬が水辺を見つめて立っています。左には曲がった散歩道が続き、周囲には木々や低い茂みがあり、湖面には緑の景色が映っています。"
+    "description": "赤いハーネスをつけた薄茶色の柴犬が、緑の多い公園の穏やかな湖のそばに立っています。左側では舗装された遊歩道が木々と刈り込まれた低木の間を曲がりながら続き、右側の水面には周囲の草木が映っています。静かで、緑が多く、曇り空の風景です。"
   },
   {
     "condition": "jp_nt",
-    "filepath": "jpman_ntpond.jpg",
-    "focal": "jpman",
+    "filepath": "jpfountain_ntpond.jpg",
+    "focal": "jpfountain",
     "background": "ntpond",
-    "description": "公園の池のそばの遊歩道に、男性が一人立っています。周囲には大きな木が多く、枝葉が頭上を覆っています。池の水面には木々が映り、全体的に緑が豊かで静かな雰囲気です。"
+    "description": "左側に曲がりくねった土の小道、右側に穏やかな池がある、緑豊かな静かな公園の風景です。背の高い葉の茂った木々が頭上に天蓋をつくり、その姿が水面にきらめきながら映っています。手前の池の近くには、苔むした四角い土台の上に小さな伝統的な石灯籠があります。日本庭園や自然保護区のような、静かで木陰があり、穏やかな雰囲気の場所です。"
   },
   {
-    "condition": "jp_us",
-    "filepath": "jpman_uscountryside.jpg",
+    "condition": "jp_nt",
+    "filepath": "jpman_ntforest.jpg",
     "focal": "jpman",
-    "background": "uscountryside",
-    "description": "広い草原に男性が立っています。左奥には赤い納屋と白い家があり、さらに奥には秋色に色づいた木々の森が広がっています。空は晴れていて、穏やかな田園風景です。"
+    "background": "ntforest",
+    "description": "男性が、静かな森の中の土のハイキングコースに立っています。彼は無表情でカメラの方を向き、濃い灰色のジャケット、ベージュのシャツ、緑のパンツ、黒い靴を着ています。背の高い木々が小道を囲み、森の地面は苔、落ち葉、低い草木で覆われています。小道は彼の後ろで森の中へと続いています。"
   },
   {
-    "condition": "jp_us",
-    "filepath": "jpwoman_usneighborhood.jpg",
+    "condition": "jp_nt",
+    "filepath": "jpwoman_ntapt.jpg",
     "focal": "jpwoman",
-    "background": "usneighborhood",
-    "description": "秋の住宅街の歩道に、女性が一人で立っています。周囲には落ち葉、色づいた木々、白い家並み、路上駐車の車があり、夕方のような柔らかい光が差しています。"
+    "background": "ntapt",
+    "description": "女性が、小さな白い花が点在する広い芝生の上に立っています。彼女は薄い色のジップアップパーカー、濃い色のジーンズ、灰色のスニーカーを身につけ、片手をポケットに入れています。彼女の後ろには、葉の茂った背の高い木々、黒い金属製のフェンス、曲がった舗装路、そして曇り空の下にいくつかの多階建てのアパート建物があります。"
+  },
+  {
+    "condition": "jp_nt",
+    "filepath": "jpwoman_ntforest.jpg",
+    "focal": "jpwoman",
+    "background": "ntforest",
+    "description": "女性が、深い森の中の土のハイキングコースに立っています。背の高い木々が小道を囲み、地面には緑の苔や下草がところどころ見えます。彼女は薄い灰色のジップアップパーカー、オリーブグリーンのシャツ、濃い色のパンツ、ハイキングシューズを身につけ、片手をポケットに入れています。小道は彼女の後ろで森の中へと続いています。"
   },
   {
     "condition": "jp_us",
     "filepath": "jpdog_usneighborhood.jpg",
     "focal": "jpdog",
     "background": "usneighborhood",
-    "description": "秋の住宅街で、茶色の柴犬が芝生の上に立っています。周囲には落ち葉が散らばり、道路沿いに車や家、黄色く色づいた木々が並んでいます。明るい日差しの穏やかな風景です。"
+    "description": "黒いハーネスをつけた薄茶色の柴犬が、静かな郊外の住宅街の歩道脇の芝生の細い帯の上に立っています。秋で、オレンジ色と茶色の落ち葉が芝生と舗装を覆っており、黄金色の葉をつけた木々が通りに並んでいます。ポーチのある家々と駐車された車が、暖かな日差しの中で道路の両側に見えます。"
   },
   {
     "condition": "jp_us",
-    "filepath": "jpfountain_uscity.jpg",
+    "filepath": "jpfountain_usneighborhood.jpg",
     "focal": "jpfountain",
-    "background": "uscity",
-    "description": "秋の公園の風景です。落ち葉が散る並木道が奥へ続き、木々は黄色く色づいています。右側には石灯籠のような石造物があり、背景には高層ビルが見えます。晴れて穏やかな雰囲気です。"
+    "background": "usneighborhood",
+    "description": "秋の静かな住宅街の風景です。前景には、歩道近くの緑の芝生の上に、小さな石造りの庭灯籠があります。右側には、前 porch と階段のある古い家々があります。左側には、並木のある歩道の脇の縁石に沿って車が駐車されています。木々は黄色やオレンジ色の秋の葉をつけており、暖かな日差しが長い影を落としています。"
+  },
+  {
+    "condition": "jp_us",
+    "filepath": "jpman_usneighborhood.jpg",
+    "focal": "jpman",
+    "background": "usneighborhood",
+    "description": "男性が、静かな住宅街の歩道の上でカメラの方を向いて立っています。秋のようで、黄色がかったオレンジ色の落ち葉が芝生と歩道を覆い、木々が通りに並んでいます。左側にはポーチのある家々があり、右側には縁石沿いに駐車された車があり、暖かな夕方遅めの日差しが風景全体を満たしています。"
   },
   {
     "condition": "jp_us",
     "filepath": "jpwoman_uscountryside.jpg",
     "focal": "jpwoman",
     "background": "uscountryside",
-    "description": "広い草地に女性が立っています。左奥に赤い納屋と白い家があり、背景には秋色の木々と森が広がっています。空は晴れて青く、穏やかな田園風景です。"
+    "description": "女性が、晴れた日に広い草地に立っています。彼女の後ろの左側には銀色の屋根の赤い納屋があり、さらに奥には白い農家の家があります。背景には、澄んだ青空の下で、オレンジ色、黄色、緑色の秋の色をした木々があります。"
+  },
+  {
+    "condition": "jp_us",
+    "filepath": "jpwoman_usneighborhood.jpg",
+    "focal": "jpwoman",
+    "background": "usneighborhood",
+    "description": "女性が、秋の静かなアメリカの郊外住宅街の歩道に立っています。彼女は紺色のジャケット、薄い色のシャツ、濃いジーンズ、灰色のスニーカーを身につけています。彼女の周囲には、ポーチのある小さな家々、駐車された車、落ち葉に覆われた芝生、そして黄色がかったオレンジ色の秋の葉をつけた大きな木々があります。"
   },
   {
     "condition": "nt_jp",
-    "filepath": "ntdog_jpyard.jpg",
-    "focal": "ntdog",
-    "background": "jpyard",
-    "description": "木々に囲まれた古い木造の寺院の境内です。石畳の参道の中央に、首輪をした灰色の犬が立っています。右側には手水鉢と石灯籠があり、静かで落ち着いた雰囲気です。"
+    "filepath": "ntbike_jpcountryside.jpg",
+    "focal": "ntbike",
+    "background": "jpcountryside",
+    "description": "静かな日本の田舎の集落の風景です。左側の水の張られた田んぼと、右側の瓦屋根を持つ伝統的な木造家屋の間を、細い舗装された小道が通っています。前景には、黒い自転車が小道の脇に停められています。遠くには、曇り空の下で、背の高い常緑樹の前に赤い鳥居が立っており、その後ろには森林に覆われた丘があります。"
+  },
+  {
+    "condition": "nt_jp",
+    "filepath": "ntcamera_jpcountryside.jpg",
+    "focal": "ntcamera",
+    "background": "jpcountryside",
+    "description": "三脚に載ったカメラが、静かな日本の田舎の集落の細い舗装された道の中央に立っています。左側には、水面に若い緑の苗が映っている水の張られた田んぼがあります。右側には、灰色の瓦屋根を持つ古い木造家屋があります。遠くには、鮮やかな赤い鳥居が背の高い木々の中にあり、その後ろには森林に覆われた丘と曇り空があります。"
   },
   {
     "condition": "nt_jp",
     "filepath": "ntcamera_jpyard.jpg",
     "focal": "ntcamera",
     "background": "jpyard",
-    "description": "日本の寺院の境内のような場所です。石畳の参道の中央に、三脚に載ったカメラが立っています。左には古い木造の建物、右には手水鉢や石灯籠、手入れされた木々があり、緑に囲まれた静かな雰囲気です。"
+    "description": "高い黒い三脚に載ったカメラが、静かな日本の寺院の中庭の石の通路の中央に立っています。左側には、引き戸、広い縁側、そして反りのある屋根を備えた古い木造建物があります。緑の葉をつけた木々が周囲を囲み、右側には刈り込まれた低木、石灯籠、そして石の手水鉢があります。地面には落ち葉が散っており、静かで木陰のある雰囲気です。"
   },
   {
     "condition": "nt_jp",
-    "filepath": "ntbench_jpcountryside.jpg",
-    "focal": "ntbench",
+    "filepath": "ntdog_jpcountryside.jpg",
+    "focal": "ntdog",
     "background": "jpcountryside",
-    "description": "田んぼの横を細い道がまっすぐ伸び、右側には古い木造家屋とベンチがあります。奥には赤い鳥居と大きな木々が立ち、さらに山や集落が見える、静かな日本の田舎風景です。"
+    "description": "黒いハーネスをつけた薄茶色の犬が、静かな日本の田舎の集落の細い舗装された道に立っています。左側には若い緑の苗のある水の張られた田んぼがあり、右側には瓦屋根を持つ伝統的な濃い色の木造家屋があります。遠くには、曇り空の下で、背の高い杉の木の下に赤い神社の鳥居が立っており、その後ろには森林に覆われた丘があります。"
   },
   {
     "condition": "nt_jp",
-    "filepath": "ntbench_jpyard.jpg",
-    "focal": "ntbench",
+    "filepath": "ntdog_jpyard.jpg",
+    "focal": "ntdog",
     "background": "jpyard",
-    "description": "静かな日本庭園の中に、古い木造の寺院建築があります。手前には石畳と木製のベンチ、周囲には砂利の庭、灯籠、手入れされた低木や高い木々があり、落ち着いた雰囲気です。"
+    "description": "薄茶色と灰色の中型犬が、静かな日本の寺院の庭の石の通路に立っています。左側には、引き戸と広い屋根を備えた古い木造の寺院建物があります。背の高い木々と刈り込まれた低木が周囲を囲み、右側には石の手水鉢があります。静かで木陰のある雰囲気です。"
   },
   {
-    "condition": "nt_jp",
-    "filepath": "ntbench_jpcity.jpg",
+    "condition": "nt_nt",
+    "filepath": "ntbench_ntapt.jpg",
     "focal": "ntbench",
-    "background": "jpcity",
-    "description": "夕暮れか夜の、京都のような古い和風の路地です。両側に木造の建物が並び、暖かい提灯や照明が灯っています。石畳の道が奥へ続き、右手には木のベンチ、突き当たりには自動販売機が2台見えます。落ち着いた静かな雰囲気です。"
+    "background": "ntapt",
+    "description": "黒い金属のひじ掛けと脚のついた木製の公園ベンチが、舗装された遊歩道のそばの芝生の上にあります。葉の茂った緑の木々が木陰をつくり、背景には大きな窓とバルコニーのあるいくつかの現代的なアパート建物が立っています。日当たりがよく静かで、手入れされた中庭や住宅公園のような風景です。"
   },
   {
     "condition": "nt_nt",
     "filepath": "ntbench_ntpond.jpg",
     "focal": "ntbench",
     "background": "ntpond",
-    "description": "湖沿いの静かな公園です。右手に木製ベンチがあり、砂利道が湖に沿って奥へ続いています。周囲は青々とした芝生と大きな木々に囲まれ、枝葉が日陰を作っています。左側には穏やかな湖面が広がり、自然豊かで落ち着いた雰囲気です。"
+    "description": "穏やかな湖畔の公園の風景です。砂利の遊歩道が水辺に沿って曲がりながら続き、大きな葉の茂った緑の木々が木陰をつくっています。木製でコンクリートの支えのあるベンチが、右側の前景で湖に向かって置かれています。芝生が小道の縁を囲み、左側には穏やかな湖が広がり、その向こうにもさらに木々があります。"
+  },
+  {
+    "condition": "nt_nt",
+    "filepath": "ntbike_ntapt.jpg",
+    "focal": "ntbike",
+    "background": "ntapt",
+    "description": "ドロップハンドルのついた黒いロードバイクが、緑の多い公園のコンクリートの歩道に停められています。その後ろには、広い芝生、大きな葉の茂った木々の並び、黒い金属製のフェンス、そしてバルコニーのあるいくつかの現代的な中層アパート建物があります。明るく穏やかな風景で、おそらく住宅のある都市部です。"
   },
   {
     "condition": "nt_nt",
     "filepath": "ntcamera_ntforest.jpg",
     "focal": "ntcamera",
     "background": "ntforest",
-    "description": "森の中の細い土の道が奥へ続いています。両側には背の高い木々が立ち並び、木漏れ日が差しています。道の右手前には、三脚に取り付けられたカメラが置かれ、森の奥を撮影しているようです。"
+    "description": "静かな木立のハイキングコースが、背の高い木々の間を通ってまっすぐ遠くへ続いています。右手前には、黒いカメラが三脚の上にあり、森を撮影するために設置されているように小道の先に向けられています。日差しが木々の間から差し込み、森の地面は苔、落ち葉、小さな植物、落ちた枝で覆われています。"
   },
   {
     "condition": "nt_nt",
     "filepath": "ntdog_ntpond.jpg",
     "focal": "ntdog",
     "background": "ntpond",
-    "description": "森の中の池のほとりに、砂利道がゆるやかに続いています。手前には黒いハーネスを付けた茶色い犬が立ち、右側の池を見つめています。周囲は緑の木々に囲まれ、水面には木々が映っています。"
-  },
-  {
-    "condition": "nt_nt",
-    "filepath": "ntdog_ntforest.jpg",
-    "focal": "ntdog",
-    "background": "ntforest",
-    "description": "森の中の細い土の遊歩道に、ハーネスを付けた中型犬が立っています。周囲には背の高い木々や緑の茂み、苔むした岩があり、木漏れ日が差し込む静かな自然の風景です。"
-  },
-  {
-    "condition": "nt_nt",
-    "filepath": "ntdog_ntapt.jpg",
-    "focal": "ntdog",
-    "background": "ntapt",
-    "description": "芝生の広場に、黒いハーネスをつけた中型の茶色い犬が立っています。犬は左向きで、周囲を見ています。背景には木々、歩道、フェンス、数階建ての集合住宅が並んでいます。全体的に緑が多い静かな住宅地の風景です。"
+    "description": "黒いハーネスをつけた薄茶色と灰色の犬が、穏やかな池のそばの砂利道に立っています。小道は、緑豊かな木立の公園の中を曲がりながら続いています。背の高い木々が水辺を囲み、その姿が池の水面に映っています。曇りの昼間の光の中で、静かで穏やかな雰囲気の風景です。"
   },
   {
     "condition": "nt_us",
-    "filepath": "ntbike_uscountryside.jpg",
-    "focal": "ntbike",
-    "background": "uscountryside",
-    "description": "広い草原の手前に黒い自転車が1台立っています。左奥には赤い納屋、その近くに白い家があり、さらに奥には秋色に染まった木々の林が広がっています。空は晴れていて、のどかな田園風景です。"
-  },
-  {
-    "condition": "nt_us",
-    "filepath": "ntdog_uscountryside.jpg",
-    "focal": "ntdog",
-    "background": "uscountryside",
-    "description": "広い草原の手前に、ハーネスをつけた茶色い犬が立っています。奥には赤い納屋と白い家があり、周囲には秋色の木々が並んでいます。空は晴れていて、穏やかな田園風景です。"
-  },
-  {
-    "condition": "nt_us",
-    "filepath": "ntdog_usneighborhood.jpg",
-    "focal": "ntdog",
-    "background": "usneighborhood",
-    "description": "秋の住宅街の歩道脇の芝生に、ハーネスをつけた中型犬が立っています。周囲には落ち葉が散り、並木は紅葉し、白い家や停車中の車、ゴミ箱が見えます。"
-  },
-  {
-    "condition": "nt_us",
-    "filepath": "ntbike_uscity.jpg",
-    "focal": "ntbike",
-    "background": "uscity",
-    "description": "秋の公園の並木道。黄色く色づいた木々と落ち葉が広がり、右手には街灯のそばに黒い自転車が停まっています。奥には高層ビル群が見え、都会の中の静かな公園風景です。"
-  },
-  {
-    "condition": "nt_us",
-    "filepath": "ntbench_uscountryside.jpg",
+    "filepath": "ntbench_usneighborhood.jpg",
     "focal": "ntbench",
+    "background": "usneighborhood",
+    "description": "秋の静かな郊外の住宅街です。風化した木製のベンチが、縁石近くの歩道のそばにあり、周囲には茶色やオレンジ色の落ち葉が散っています。車道のある小さな平屋の家々が通りに並び、鮮やかな赤、オレンジ、黄色の葉をつけた大きな木々が頭上に枝を広げています。道路沿いにはごみ箱や駐車された車も見えます。"
+  },
+  {
+    "condition": "nt_us",
+    "filepath": "ntbike_usneighborhood.jpg",
+    "focal": "ntbike",
+    "background": "usneighborhood",
+    "description": "秋の静かな住宅街の風景です。黒い自転車が、歩道と道路の間の芝生の帯に停められており、周囲にはオレンジ色や茶色の落ち葉が散っています。通りの向かい側にはポーチのある小さな家々が並び、秋の葉をつけた木々が歩道の上に枝を広げています。落ち着いた郊外らしい雰囲気の風景です。"
+  },
+  {
+    "condition": "nt_us",
+    "filepath": "ntcamera_uscity.jpg",
+    "focal": "ntcamera",
+    "background": "uscity",
+    "description": "三脚に載ったカメラが、大きな都市公園の舗装された小道のそばに立っています。黄色い秋の葉をつけた背の高い木々が小道に並び、地面には落ち葉が散っています。近くには黒い街灯があります。遠くには、木々の向こうに高層ビル群がそびえており、ニューヨークのセントラルパークのような公園を思わせます。"
+  },
+  {
+    "condition": "nt_us",
+    "filepath": "ntcamera_uscountryside.jpg",
+    "focal": "ntcamera",
     "background": "uscountryside",
-    "description": "広い草原に木製のベンチが一つ置かれています。奥には赤い納屋と小さな家があり、そのさらに先に秋色の森が広がっています。空は晴れていて、静かな田園風景です。"
+    "description": "三脚に載ったカメラが、草地に立ち、田舎の農場風景に向けられています。遠くの左側には灰色の屋根をもつ大きな赤い納屋があり、その後ろには白い農家の家が一部見えています。背景には、緑、黄色、オレンジ色の秋の色をした木々の列が、澄んだ青空の下に広がっています。"
+  },
+  {
+    "condition": "nt_us",
+    "filepath": "ntcamera_usneighborhood.jpg",
+    "focal": "ntcamera",
+    "background": "usneighborhood",
+    "description": "背の高い三脚に載ったデジタル一眼レフカメラが、郊外の住宅街の道路脇の芝生の帯に立っています。秋の落ち葉が芝生と歩道を覆っています。レンガ造りの家々、車道、駐車された車、ごみ箱、そしてオレンジ色や黄色の葉をつけた木々が、静かな住宅街に並んでいます。"
   },
   {
     "condition": "us_jp",
-    "filepath": "usman_jpcountryside.jpg",
-    "focal": "usman",
-    "background": "jpcountryside",
-    "description": "田舎の砂利道に男性が立っています。両側に古い木造家屋と緑の田んぼがあり、道の奥には赤い鳥居と背の高い木々が見えます。空は薄曇りです。"
-  },
-  {
-    "condition": "us_jp",
-    "filepath": "usman_jpyard.jpg",
-    "focal": "usman",
-    "background": "jpyard",
-    "description": "木々に囲まれた静かな寺院の境内です。左側に古い木造の和風建築があり、石畳の参道が手前から建物へ続いています。右側にはチェック柄のシャツを着た男性が立っています。全体に緑が多く、落ち着いた雰囲気です。"
-  },
-  {
-    "condition": "us_jp",
-    "filepath": "uswoman_jpcity.jpg",
-    "focal": "uswoman",
-    "background": "jpcity",
-    "description": "夕暮れの石畳の細い路地に、木造の伝統的な建物が並んでいます。右側の店先には丸い提灯が灯り、その下に紺色の上着を着た女性が立っています。奥には青い自動販売機が見えます。"
-  },
-  {
-    "condition": "us_jp",
-    "filepath": "usdog_jpcountryside.jpg",
+    "filepath": "usdog_jpcity.jpg",
     "focal": "usdog",
-    "background": "jpcountryside",
-    "description": "田んぼ沿いの細い道に、ハーネスを着けた黄色いラブラドールが立っています。右には古い木造家屋が並び、奥には赤い鳥居と背の高い木々、山が見える静かな日本の田舎風景です。"
+    "background": "jpcity",
+    "description": "黒いハーネスをつけた黄色いラブラドール・レトリバーが、狭い石畳の路地の中央に立っています。路地の両側には、伝統的な日本の木造建物、暖かな提灯、そして引き戸風の扉が並んでいます。石畳は濡れていて光を反射しており、遠くでは明るい自動販売機が光っていて、居心地のよい夕方の雰囲気をつくっています。"
+  },
+  {
+    "condition": "us_jp",
+    "filepath": "usfountain_jpcity.jpg",
+    "focal": "usfountain",
+    "background": "jpcity",
+    "description": "暗い木造の建物が並ぶ、狭い石畳の路地です。おそらく伝統的な日本の街並みです。左側には大きな段状の石造りの噴水があり、水が丸い水盤に流れ込んでいます。壁沿いには暖かな丸い紙提灯が灯っています。さらに奥の路地には、明るい青い自動販売機が、落ち着いた木と石の風景の中でひときわ目立っています。"
   },
   {
     "condition": "us_jp",
     "filepath": "usfountain_jpcountryside.jpg",
     "focal": "usfountain",
     "background": "jpcountryside",
-    "description": "田舎の集落の風景です。左右に瓦屋根の古い木造家屋が並び、中央には未舗装の道が奥へ続いています。右手前には丸い石造りの噴水があり、水が流れています。奥には緑の田んぼと木々、小さな赤い鳥居のような建物が見え、静かでのどかな雰囲気です。"
+    "description": "静かな田舎道が、濃い色の瓦屋根をもつ伝統的な木造家屋の間を通っています。手前右側には、砂利の一角に設置された灰色の石造りの段状の噴水があり、水が丸い水盤へと静かに流れています。低い石垣、葉の茂った木々、緑の野原が家々を囲んでいます。遠くには、小さな赤い神社のような建物が、ところどころ雲のある空の下で森林に覆われた丘を背景に立っています。"
   },
   {
-    "condition": "us_nt",
-    "filepath": "usfountain_ntapt.jpg",
-    "focal": "usfountain",
-    "background": "ntapt",
-    "description": "芝生の広場の中央に、石造りの二段の噴水があります。周囲には歩道と円形の石畳があり、背後には緑の木々とレンガ造りの集合住宅が並んでいます。明るい昼間で、落ち着いた住宅街の中庭のような雰囲気です。"
-  },
-  {
-    "condition": "us_nt",
-    "filepath": "uswoman_ntapt.jpg",
-    "focal": "uswoman",
-    "background": "ntapt",
-    "description": "芝生の広い公園に、女性が一人立っています。白いTシャツにカーキ色のジャケット、黒いズボン、ベージュの靴を身につけています。周囲には木々が並び、奥にマンションのような建物が見えます。空は曇っています。"
-  },
-  {
-    "condition": "us_nt",
-    "filepath": "usman_ntpond.jpg",
+    "condition": "us_jp",
+    "filepath": "usman_jpcity.jpg",
     "focal": "usman",
-    "background": "ntpond",
-    "description": "公園の湖のほとりに、男性が立っています。男性はデニムジャケットとベージュのズボンを着ています。周囲には大きな木々が並び、緑の葉が頭上を覆っています。湖面には木々が映り、穏やかな雰囲気です。"
+    "background": "jpcity",
+    "description": "男性が、伝統的な木造建物が並ぶ狭い石畳の路地に立っています。おそらく日本です。暖かな丸い紙提灯が左側に吊るされ、木の格子の店先の上で光っています。さらに奥には自動販売機が見えます。静かで雰囲気のある、やわらかな夕方の光の風景です。"
+  },
+  {
+    "condition": "us_jp",
+    "filepath": "uswoman_jpcity.jpg",
+    "focal": "uswoman",
+    "background": "jpcity",
+    "description": "女性が、伝統的な日本の木造建物が並ぶ狭い石畳の路地に立っています。右側の彼女の上には暖かな紙提灯が吊るされ、縦の木の格子にやわらかな光を投げかけています。路地は奥へと続き、その突き当たりには明るく光る自動販売機が立っています。静かで歴史を感じさせる、夕暮れ時らしい雰囲気の風景です。"
   },
   {
     "condition": "us_nt",
     "filepath": "usdog_ntapt.jpg",
     "focal": "usdog",
     "background": "ntapt",
-    "description": "芝生の広場に、淡い黄色のラブラドール犬が立っています。黒いハーネスを着け、周囲には木々とマンションが並んでいます。空は雲が多く、明るい日中の屋外です。"
+    "description": "黒いハーネスをつけた黄色いラブラドール・レトリバーが、緑の芝生の上に立っています。犬の後ろには、アパートの建物、木々、金属製のフェンス、そして歩道があります。空にはところどころ雲があり、手入れされた住宅地の公園や中庭のような風景です。"
+  },
+  {
+    "condition": "us_nt",
+    "filepath": "usdog_ntforest.jpg",
+    "focal": "usdog",
+    "background": "ntforest",
+    "description": "黒いハーネスをつけた薄い色のラブラドール・レトリバーが、静かな森の土の小道に立っています。背の高い木々、緑の常緑樹、シダ、苔むした岩が小道の周囲を囲み、森の中には日差しが差し込んでいます。"
   },
   {
     "condition": "us_nt",
     "filepath": "usfountain_ntforest.jpg",
     "focal": "usfountain",
     "background": "ntforest",
-    "description": "森の中の小道のそばに、三段の石造りの噴水があります。周囲は背の高い木々と緑の草に囲まれ、木漏れ日が地面に差し込む静かで幻想的な雰囲気です。噴水からは水が流れ落ちています。"
+    "description": "三段の石造りの噴水が、静かな緑豊かな森の中にあります。水が上からやさしく下の鉢と丸い水盤へ流れ落ちています。右側では土の小道がその脇を曲がりながら通っており、背の高い木々、シダ、苔、そして木漏れ日の中を続いています。"
   },
   {
-    "condition": "us_us",
-    "filepath": "uswoman_uscountryside.jpg",
+    "condition": "us_nt",
+    "filepath": "uswoman_ntforest.jpg",
     "focal": "uswoman",
-    "background": "uscountryside",
-    "description": "広い草原に女性が立っています。背景には赤い納屋、白い家、大きな木、紅葉した森があり、晴れた青空が広がっています。女性はデニムジャケットとジーンズ、茶色のブーツを身につけています。"
+    "background": "ntforest",
+    "description": "女性が、深い森の中の狭い土の小道をカメラに向かって歩いています。彼女は緑のジャケット、濃い色のパンツ、ハイキングシューズを身につけています。小道の両側には背の高い木々が並び、森の地面には緑の苔、枝、下草があります。静かで自然な、穏やかな森歩きのような風景です。"
+  },
+  {
+    "condition": "us_nt",
+    "filepath": "uswoman_ntpond.jpg",
+    "focal": "uswoman",
+    "background": "ntpond",
+    "description": "女性が、穏やかな池のそばにある緑の多い公園の土の小道に立っています。彼女は薄いデニムジャケット、ベージュのシャツ、オリーブ色のパンツ、スニーカーを身につけています。大きな葉の茂った木々が頭上に枝を広げ、左側の池には木々が映っています。静かで穏やかな雰囲気の風景です。"
   },
   {
     "condition": "us_us",
     "filepath": "usdog_uscountryside.jpg",
     "focal": "usdog",
     "background": "uscountryside",
-    "description": "広い緑の草原に、白いラブラドールのような犬が立っています。奥には赤い大きな納屋と白い家があり、その後ろに紅葉した森が広がっています。空は晴れていて、のどかな田舎の風景です。"
+    "description": "黄色いラブラドール・レトリバーが、晴れた日の広い緑の草地に立っています。遠くの左側には白い屋根の大きな赤い納屋があり、その後ろには農家の家が一部見えています。背景には、緑、オレンジ色、金色の秋の色をした木々の列が、澄んだ青空の下に広がっています。"
   },
   {
     "condition": "us_us",
     "filepath": "usfountain_uscountryside.jpg",
     "focal": "usfountain",
     "background": "uscountryside",
-    "description": "田園風景の中に、三段の石造りの噴水があります。噴水の周りは芝生と砂利道で、左奥に赤い大きな納屋、さらに奥に白い家が見えます。背景には秋色の木々と広い畑が広がり、空は晴れています。"
+    "description": "三段の石造りの噴水が前景にあり、水が丸い水盤へと静かに流れています。その後ろには、広い緑の芝生と、その中を曲がりながら通る砂利の車道があります。左側には白い縁取りのある大きな赤い納屋が立ち、さらに奥には木々に一部隠れた農家の家があります。背景には、澄んだ青空の下で、開けた畑と秋色の木々の列が見えます。"
   },
   {
     "condition": "us_us",
-    "filepath": "uswoman_uscity.jpg",
-    "focal": "uswoman",
-    "background": "uscity",
-    "description": "秋の公園で、落ち葉の散る広い遊歩道の脇に女性が立っています。周囲には黄色く色づいた木々が並び、奥には高層ビルの街並みが見えます。明るい日差しの穏やかな風景です。"
-  },
-  {
-    "condition": "us_us",
-    "filepath": "usman_uscity.jpg",
+    "filepath": "usman_uscountryside.jpg",
     "focal": "usman",
-    "background": "uscity",
-    "description": "秋の公園の小道に男性が立っています。周囲は黄色く色づいた木々と落ち葉に囲まれ、左側に街灯があります。奥には高層ビル群が見え、自然と都会が重なった風景です。"
+    "background": "uscountryside",
+    "description": "男性が、晴れた日の広い芝生の草地に立っています。彼はジーンズ、ブーツ、灰色のTシャツ、そして開いたチェック柄のシャツを着ています。彼の後ろの左側には銀色の屋根の大きな赤い納屋があり、さらに奥には白い農家の家があります。背景には、澄んだ青空の下で、初秋の色をした木々の列が広がっています。"
+  },
+  {
+    "condition": "us_us",
+    "filepath": "usman_usneighborhood.jpg",
+    "focal": "usman",
+    "background": "usneighborhood",
+    "description": "男性が、静かな郊外の住宅街の歩道に立っています。彼は紺色のジャケット、灰色のシャツ、濃いジーンズ、灰色のスニーカーを身につけています。左側にはポーチのある白い家々が通りに並び、道路沿いには車が駐車され、大きな木々が黄金色の秋の葉をつけて暖かな日差しを風景に落としています。"
+  },
+  {
+    "condition": "us_us",
+    "filepath": "uswoman_uscountryside.jpg",
+    "focal": "uswoman",
+    "background": "uscountryside",
+    "description": "女性が、晴れた日の広い芝生の草地に立っています。彼女は濃いデニムジャケット、しま模様のシャツ、ジーンズ、茶色のアンクルブーツを身につけています。彼女の後ろの左側には明るい色の屋根を持つ大きな赤い納屋があり、さらに奥には白い農家の家があります。背景には、澄んだ青空の下で、緑、オレンジ色、黄色の秋の色をした木々があります。"
   }
 ];
